@@ -105,3 +105,13 @@ The GPU count must match `evaluator_cfg.sampler.batch_size`.
 
 This code is based on [OpenGait](https://github.com/ShiqiYu/OpenGait) and is
 intended for academic research.
+
+## Cite
+```txt
+@inproceedings{duan2027mhrgait,
+  title     = {MHRGait: Gait Recognition from Momentum Human Rig Pose},
+  author    = {Duan, Huiran and Zhou, Qian and Guo, Xianda and Zou, Hua and Zhao, Guoying and Wang, Zhongyuan and Tian, Yingli},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2027}
+}
+```
