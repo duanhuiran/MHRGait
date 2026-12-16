@@ -1,8 +1,104 @@
-# MHRGait and MHRGait++
+<div align="center">
+
+<h1><img src="assets/mhrgait/logo.svg" height="48" align="absmiddle" alt="MHRGait logo">&nbsp;MHRGait:<br>Gait&nbsp;Recognition&nbsp;from Momentum&nbsp;Human&nbsp;Rig&nbsp;Pose</h1>
+
+<p>
+<a href="https://aaai.org/conference/aaai/aaai-27/"><img src="https://img.shields.io/badge/AAAI_2027-Main_Technical_Track-1f4d97?style=for-the-badge&amp;labelColor=05070b&amp;logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAACAAAAAdCAQAAABhl6YMAAAACXBIWXMAAAAAAAAAAQCEeRdzAAAECElEQVR42pWUbUxbVRjHH6ClHZvWibRUJTqYYQaGzoiJ2pg4xvSLZh82tMPF4Qc%2FuBoZk2XObDo1G1t02VwVp%2Fsyk6UlTsTJVDQi4EBF3RqEAW0ZgqN0pZa9UNaXe%2B%2Ff59w7Ml9GVk7T3J7T5%2Fk95zz%2F%2F7lEs4wMovQSGnGPukr4VzrNcaQxIZ1aV4JHa7mYpc0NwPXTVlHspAxJiXkq5krgWN3N5KkCpISCyx1PcL5uTvWZUDVPHpEhS5A%2FeYBoHlNT7gMH6grIt43rx4HwETNV3tZut6pdSa0%2Bx%2B204rysyDKi795lIe92JHfmpEgQ9Yto8KBWv3ePgd64FSEJA%2B8X8T8pENJZgCNLkZQkWUGwNjuHvO%2BBp1AOLUvBEJydYaPxZoX7D5x8aQEdLkFclhk28ebt1wWkqXK1lQNyUgZOr9Hl04UmDdazMZsspLu%2BfR6jy79yShL4anUWNa%2FQYMrgGl0eDdWUzVejZrfPTfTjs5wi7NO2lB6k5E8Kz4Cf7SY6auPnuoUcNYspxfoGI%2F5Q7aM02kzUvk6DTZ%2B4jx6iRAcfy%2B8wzEIQ8lmp91Uhn4KIK4%2B9CL8KwxePLqBvnobai96t1mvLKUxSl4tJzT4HC7Po9y1XYEfzaX0mBrkTSVZjss5yDUuJ%2BoU0UK%2Bl9L1tph1WhFVY7KMiPXk2QW2sJClsqcL%2F70Ho6y5GQlX8XO0tRvIe0GCD%2B%2FNoew5CvI7kCPcESLiK%2FuMIYZ9SmjymKX5qo4k%2BKEZMhYU3WfTk3cvZGPnsSWp%2FhbGY%2FLyUMzL%2BbZ%2BWMrFJPmf%2Fan0%2BXfxUk8%2B%2FOZf2LUGU68q77iR6imID4i3Vslx39R0j7LOS4t2cwqfsrDBR03KOl1gBn93IsAYgHoDsXkG03oywEuB5dzlnZczYZyF1zSjecS8rnuzS6v9SeQM12KBc7HtRX1864XqcfnutxfEMnXMB39qzNEOIr8OAM5p9mh65kVorNVi06356mBLfA8PHXkh3LYu841%2F7V73btmO%2BjzWB15F5hWChnhnFG%2B6gKgN8mn2Ol2XRlxWAosSjl1qV2A%2BbT2xt23BhSPZMn1G4qz1b2BDidtWZEVEVn%2F7wbiP11Gqv0mBjAT2nRz%2B3VUjAnPbqj59vrpoaVmdghSK7zZy%2BmPqdWv3Te630ugUTssL9izmLiTqrOVAW4VK009H3VvfaoT3fVZ73KcwU6%2F3OxWyfJax4kqehl80G8u7j4BjgO7CItmVjnNd5C%2BJK%2BxtDx2vJt3uoaSoo9gPVpe5CGmsR1gA8NSZy3gM1A5Ga3Ezy71d9949x6tBU%2BOpMnGzsawq4EJDHpU67sYAuORGUhxEcrbbSrny%2Bi2dxFmPaRxlFAFGE%2BDmz8ifGA66%2FAR%2FxCtWhyqLlAAAAAElFTkSuQmCC" alt="AAAI 2027, Main Technical Track"></a>
+<a href="https://arxiv.org/abs/2607.29083"><img src="https://img.shields.io/badge/arXiv-2607.29083-b31b1b?style=for-the-badge&amp;labelColor=05070b&amp;logo=arxiv&amp;logoColor=white" alt="arXiv 2607.29083"></a>
+<a href="https://duanhuiran.github.io/MHRGait-Project/"><img src="https://img.shields.io/badge/Project-Page-3d8bff?style=for-the-badge&amp;labelColor=05070b&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI%2BPHBhdGggZD0iTTE2IDQuNmExMS40IDExLjQgMCAxIDEtMTAuNiA3LjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNkOGJmZiIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zLjIgOS40bDIuNCAyLjkgMy4yLTEuOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2Q4YmZmIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPGNpcmNsZSBjeD0iMTYiIGN5PSIxNiIgcj0iNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmY3YTJlIiBzdHJva2Utd2lkdGg9IjIuNCIvPjxjaXJjbGUgY3g9IjE2IiBjeT0iMTYiIHI9IjEuOCIgZmlsbD0iI2VlZjJmNyIvPjwvc3ZnPg%3D%3D" alt="Project page"></a>
+<a href="#citation"><img src="https://img.shields.io/badge/BibTeX-Cite-ff7a2e?style=for-the-badge&amp;labelColor=05070b" alt="BibTeX"></a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mhrgait/hero_dark.webp">
+  <img src="assets/mhrgait/hero_light.webp" width="100%" alt="Five SUSTech1K walkers decoded from MHR parameters, shown in turn as the decoded mesh and as the articulated rig">
+</picture>
+
+</div>
+
+<br>
 
 Official implementation of **MHRGait** for MHR-based gait recognition and
 **MHRGait++** for end-to-end silhouette and MHR recognition, built with
 [OpenGait](https://github.com/ShiqiYu/OpenGait).
+
+## News
+
+- **[Dec 2026]** MHRGait is accepted to **AAAI 2027** (Main Technical Track).
+- **[Dec 2026]** The [project page](https://duanhuiran.github.io/MHRGait-Project/) is online.
+
+## Overview
+
+Gait recognition is shaped by its input representation. Silhouettes encode
+projected body shape, skeletons encode sparse joint coordinates, and 3D meshes
+encode dense surface geometry. We introduce
+[Momentum Human Rig](https://github.com/facebookresearch/MHR) (MHR) pose as a
+gait representation: each frame is described by 76 body and 108 hand parameters
+estimated from monocular video. **MHRGait** recognizes people from these
+articulated controls, and **MHRGait++** combines them with silhouettes.
+
+### MHR pose as a gait representation
+
+<table>
+  <tr>
+    <th></th>
+    <th align="center">Silhouette</th>
+    <th align="center">Skeleton</th>
+    <th align="center">3D mesh</th>
+    <th align="center">MHR pose</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><img src="assets/mhrgait/rep_silhouette.webp" width="150" alt="Silhouette"></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mhrgait/rep_skeleton_dark.webp"><img src="assets/mhrgait/rep_skeleton_light.webp" width="150" alt="Skeleton"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mhrgait/rep_mesh_dark.webp"><img src="assets/mhrgait/rep_mesh_light.webp" width="150" alt="3D mesh"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mhrgait/rep_mhr_dark.webp"><img src="assets/mhrgait/rep_mhr_light.webp" width="150" alt="MHR pose"></picture></td>
+  </tr>
+  <tr>
+    <td><b>Format</b></td>
+    <td align="center">Binary mask</td>
+    <td align="center">Joint coordinates</td>
+    <td align="center">Vertex coordinates</td>
+    <td align="center">Rig parameters</td>
+  </tr>
+  <tr>
+    <td><b>Kinematics</b></td>
+    <td align="center">Shape-coupled</td>
+    <td align="center">Scale-coupled</td>
+    <td align="center">Surface-coupled</td>
+    <td align="center"><b>Decoupled</b></td>
+  </tr>
+  <tr>
+    <td><b>Size</b></td>
+    <td align="center">64 × 44</td>
+    <td align="center">17 × 2</td>
+    <td align="center">18439 × 3</td>
+    <td align="center">76 + 108</td>
+  </tr>
+</table>
+
+<sub>One gait cycle of SUSTech1K subject 0757. Silhouette: official aligned
+silhouette. Skeleton: 2D joints estimated by SAM 3D Body. Mesh and MHR pose:
+decoded from the recovered MHR parameters and lightly smoothed over time for
+display; blue arrows mark body controls and orange arrows hand controls.</sub>
+
+### Offline construction of MHR pose
+
+Following [SAM-Body4D](https://arxiv.org/abs/2512.08406), a frozen
+[SAM 3](https://github.com/facebookresearch/sam3) video tracker maintains the
+target identity across frames and supplies a target mask for each frame, and a
+frozen [SAM 3D Body](https://github.com/facebookresearch/sam-3d-body) model
+estimates MHR parameters from the masked frames. The resulting MHR pose
+trajectory is the sole input to MHRGait.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mhrgait/pipeline_dark.jpg">
+  <img src="assets/mhrgait/pipeline_light.jpg" width="100%" alt="RGB frame, SAM 3 target mask, and MHR pose decoded from SAM 3D Body">
+</picture>
+
+<sub>Left to right: RGB frame, SAM 3 target mask, MHR pose estimated by SAM 3D
+Body (decoded here for display). SUSTech1K subject 0369, as in Fig. 2 of the
+paper. Faces are blurred.</sub>
 
 ## Results
 
@@ -19,6 +115,20 @@ training from scratch, and modality-balanced retrieval.
 | CCGR-MINI | MHRGait++ | Rank-1 **41.61**, Rank-5 **64.00**, mAP **37.99**, mINP **23.90** |
 | CASIA-B* | MHRGait | NM **97.24**, BG **84.31**, CL **81.01**, Mean **87.52** |
 | CASIA-B* | MHRGait++ | NM **98.68**, BG **95.56**, CL **89.35**, Mean **94.53** |
+
+### Representation comparison under compound covariates
+
+<div align="center">
+<img src="assets/mhrgait/covariate_night.webp" alt="RGB, official silhouette and decoded MHR pose of SUSTech1K subject 0639, carrying at night">
+</div>
+
+<sub>SUSTech1K subject 0639, carrying at night. Left to right: RGB, official
+silhouette, MHR pose decoded from the same frames. Faces are blurred.</sub>
+
+Low illumination severely fragments the official silhouette, while the MHR pose
+decoded from the same frames retains the articulated body configuration. On
+SUSTech1K night sequences, MHRGait++ reaches 57.2% Rank-1, compared with 28.8%
+for its DeepGaitV2 silhouette backbone.
 
 ## Installation
 
@@ -106,8 +216,9 @@ The GPU count must match `evaluator_cfg.sampler.batch_size`.
 This code is based on [OpenGait](https://github.com/ShiqiYu/OpenGait) and is
 intended for academic research.
 
-## Cite
-```txt
+## Citation
+
+```bibtex
 @inproceedings{duan2027mhrgait,
   title     = {MHRGait: Gait Recognition from Momentum Human Rig Pose},
   author    = {Duan, Huiran and Zhou, Qian and Guo, Xianda and Zou, Hua and Zhao, Guoying and Wang, Zhongyuan and Tian, Yingli},
